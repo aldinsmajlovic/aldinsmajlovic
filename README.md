@@ -16,7 +16,6 @@ I am an IT Security Student at IT-Högskolan, specializing in **Network Penetrat
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 <br>
 ![Nmap](https://img.shields.io/badge/Nmap-004088?style=for-the-badge&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-333333?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Nuclei](https://img.shields.io/badge/Nuclei-00C7B7?style=for-the-badge&logo=radar&logoColor=white)
 <br>

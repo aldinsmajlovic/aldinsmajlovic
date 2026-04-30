@@ -20,7 +20,7 @@ I am an IT Security Student at IT-Högskolan, specializing in **Network Penetrat
 ![Nuclei](https://img.shields.io/badge/Nuclei-00C7B7?style=for-the-badge&logo=radar&logoColor=white)
 <br>
 ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ---
 
 ### Connect
